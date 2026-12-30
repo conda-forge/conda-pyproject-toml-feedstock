@@ -24,6 +24,7 @@ requirements:
   run:
     - conda >=26.9.1
     - grayskull >=3.2.0
+    - packaging >=26.4
     - python >=${{ python_min }}
 
 tests:
